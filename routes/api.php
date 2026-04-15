@@ -54,7 +54,7 @@ Route::post('/admin/login', [AdminController::class, 'login']);
 Route::get('/abouts', [AboutController::class, 'index']);
 Route::get('/abouts/{id}', [AboutController::class, 'show']);
 Route::put('/abouts/{id}', [AboutController::class, 'update']);
-
+Route::delete('/abouts/{id}', [AboutController::class, 'destroy']);
 
 // ===================================================
 // 🔥 ROUTE KHUSUS UNTUK GAMBAR (ANTI CORS ERROR)
